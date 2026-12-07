@@ -6,24 +6,24 @@ workflows:
     '.github/workflows/CD.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/github-script@v9.0.0'
-        - 'actions/setup-java@v6.3.0'
+        - 'actions/setup-java@v5.7.0'
         - 'azure/aks-set-context@v5.0.1'
         - 'azure/k8s-bake@v4.1.1'
-        - 'azure/k8s-deploy@v7.0.1'
+        - 'azure/k8s-deploy@v5.0.3'
         - 'azure/login@v3.1.0'
-        - 'azure/use-kubelogin@v1.3'
+        - 'azure/use-kubelogin@v1'
         - 'docker/build-push-action@v7.4.0'
         - 'docker/login-action@v4.8.0'
         - 'docker/metadata-action@v6.2.0'
     '.github/workflows/MD.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/github-script@v9.0.0'
-        - 'actions/setup-java@v6.3.0'
+        - 'actions/setup-java@v5.7.0'
         - 'azure/aks-set-context@v5.0.1'
         - 'azure/k8s-bake@v4.1.1'
-        - 'azure/k8s-deploy@v7.0.1'
+        - 'azure/k8s-deploy@v5.0.3'
         - 'azure/login@v3.1.0'
-        - 'azure/use-kubelogin@v1.3'
+        - 'azure/use-kubelogin@v1'
         - 'docker/build-push-action@v7.4.0'
         - 'docker/login-action@v4.8.0'
         - 'docker/metadata-action@v6.2.0'
@@ -38,9 +38,9 @@ dependencies:
         commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
         owner_id: 44036562
         repo_id: 205262760
-    'actions/setup-java@v6.3.0':
-        ref: 'v6.3.0'
-        commit: 'sha1-d1374f8ac74474200d16ef8ecee22c7ae7a51880'
+    'actions/setup-java@v5.7.0':
+        ref: 'v5.7.0'
+        commit: 'sha1-b6effb05e454b25005698d916606bdc6ffcbf961'
         owner_id: 44036562
         repo_id: 196057608
     'azure/aks-set-context@v5.0.1':
@@ -53,9 +53,9 @@ dependencies:
         commit: 'sha1-bf8bfd33b007edea820fe80983239bca24012239'
         owner_id: 6844498
         repo_id: 216777951
-    'azure/k8s-deploy@v7.0.1':
-        ref: 'v7.0.1'
-        commit: 'sha1-bf1ec05e1d736ac4ac70bae889d3ec48c79e2213'
+    'azure/k8s-deploy@v5.0.3':
+        ref: 'v5.0.3'
+        commit: 'sha1-b0f33712c6b266c3ddd7e96416fcc7a7837d98dc'
         owner_id: 6844498
         repo_id: 206295157
     'azure/login@v3.1.0':
@@ -63,9 +63,9 @@ dependencies:
         commit: 'sha1-a641126d1b8aa4d1fa005f4f92df94a3a4c4c906'
         owner_id: 6844498
         repo_id: 210798615
-    'azure/use-kubelogin@v1.3':
-        ref: 'v1.3'
-        commit: 'sha1-0ce7c36141aa27d4934872cf00b0120804c98a29'
+    'azure/use-kubelogin@v1':
+        ref: 'v1'
+        commit: 'sha1-76597ae0fcbaace21b05e13a2cbf8daee2c6e820'
         owner_id: 6844498
         repo_id: 573563450
     'docker/build-push-action@v7.4.0':
