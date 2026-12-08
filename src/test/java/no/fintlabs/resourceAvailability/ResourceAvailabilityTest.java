@@ -17,7 +17,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 @DataJpaTest
 @Testcontainers
-@ActiveProfiles("Test")
+@ActiveProfiles("test")
 @Import(ResourceAvailabilityService.class)
 class ResourceAvailabilityTest  extends DatabaseIntegrationTest {
 
