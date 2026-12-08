@@ -3,6 +3,7 @@ package no.fintlabs.kodeverk.applikasjonskategori;
 import no.fintlabs.DatabaseIntegrationTest;
 import no.fintlabs.applicationResource.ApplicationResource;
 import no.fintlabs.applicationResource.ApplicationResourceRepository;
+import jakarta.persistence.EntityManager;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -29,6 +30,9 @@ class ApplikasjonskategoriServiceIntegrationTest extends DatabaseIntegrationTest
 
     @Autowired
     private ApplicationResourceRepository applicationResourceRepository;
+
+    @Autowired
+    private EntityManager entityManager;
 
     @BeforeEach
     void setUp() {
@@ -72,6 +76,7 @@ class ApplikasjonskategoriServiceIntegrationTest extends DatabaseIntegrationTest
         applicationResource.setApplicationCategory(Set.of(applikasjonskategori));
         applicationResourceRepository.saveAndFlush(applicationResource);
 
+        entityManager.clear();
         applikasjonskategoriService.deleteApplikasjonskategori(applikasjonskategori.getId());
 
         assertEquals(Set.of(), Set.copyOf(applicationResourceRepository.findAllDistinctApplicationCategories()));
